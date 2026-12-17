@@ -52,7 +52,7 @@ filters:
     status: true
     weight: -10
     settings:
-      allowed_html: '<br> <p> <h2 id> <h3 id> <h4 id> <h5 id> <h6 id> <cite> <a hreflang href target="_blank"> <blockquote cite> <ul type> <ol type start> <strong> <em> <code> <li> <img src alt height width data-entity-uuid data-entity-type data-caption data-align> <drupal-media data-entity-type data-entity-uuid alt data-caption data-align>'
+      allowed_html: '<a hreflang href target="_blank"> <blockquote cite> <br> <cite> <code> <drupal-media data-entity-type data-entity-uuid alt data-caption data-align> <em> <h2 id> <h3 id> <h4 id> <h5 id> <h6 id> <img src alt height width data-entity-uuid data-entity-type data-caption data-align> <li> <ol type start> <p> <strong> <ul type>'
       filter_html_help: false
       filter_html_nofollow: false
   filter_html_image_secure:

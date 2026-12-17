@@ -8,7 +8,7 @@ dependencies:
     - field.field.paragraph.title_text.field_title
     - paragraphs.paragraphs_type.title_text
   module:
-    - text
+    - text_with_summary
 id: paragraph.title_text.preview
 targetEntityType: paragraph
 bundle: title_text

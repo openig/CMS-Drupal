@@ -6,7 +6,7 @@ dependencies:
     - block_content.type.bloc_newsletter
     - field.storage.block_content.body
   module:
-    - text
+    - text_with_summary
 id: block_content.bloc_newsletter.body
 field_name: body
 entity_type: block_content

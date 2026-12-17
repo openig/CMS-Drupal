@@ -6,7 +6,7 @@ dependencies:
     - block_content.type.texte_et_couleur
     - field.storage.block_content.body
   module:
-    - text
+    - text_with_summary
 id: block_content.texte_et_couleur.body
 field_name: body
 entity_type: block_content

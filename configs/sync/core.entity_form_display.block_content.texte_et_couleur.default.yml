@@ -10,7 +10,7 @@ dependencies:
   module:
     - color_field
     - link
-    - text
+    - text_with_summary
 id: block_content.texte_et_couleur.default
 targetEntityType: block_content
 bundle: texte_et_couleur

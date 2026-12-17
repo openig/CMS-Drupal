@@ -7,7 +7,7 @@ dependencies:
     - field.field.paragraph.texte_dropdown.field_title
     - paragraphs.paragraphs_type.texte_dropdown
   module:
-    - text
+    - text_with_summary
 id: paragraph.texte_dropdown.default
 targetEntityType: paragraph
 bundle: texte_dropdown

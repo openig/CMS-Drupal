@@ -6,7 +6,7 @@ dependencies:
     - field.storage.node.field_description
     - node.type.ressource
   module:
-    - text
+    - text_with_summary
 id: node.ressource.field_description
 field_name: field_description
 entity_type: node

@@ -9,7 +9,7 @@ dependencies:
     - image.style.thumbnail
     - paragraphs.paragraphs_type.picto_text
   module:
-    - image
+    - svg_image
     - text
 id: paragraph.picto_text.default
 targetEntityType: paragraph
