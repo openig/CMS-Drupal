@@ -11,7 +11,7 @@ dependencies:
   module:
     - link
     - telephone
-    - text
+    - text_with_summary
 id: block_content.adresse_et_contact.default
 targetEntityType: block_content
 bundle: adresse_et_contact

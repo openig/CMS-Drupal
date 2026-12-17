@@ -13,6 +13,7 @@ dependencies:
     - better_exposed_filters
     - search_api
     - text
+    - text_with_summary
 id: resultats_de_recherche
 label: 'Résultats de recherche'
 module: views

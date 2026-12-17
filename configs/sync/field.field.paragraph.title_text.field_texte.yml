@@ -6,7 +6,7 @@ dependencies:
     - field.storage.paragraph.field_texte
     - paragraphs.paragraphs_type.title_text
   module:
-    - text
+    - text_with_summary
 id: paragraph.title_text.field_texte
 field_name: field_texte
 entity_type: paragraph

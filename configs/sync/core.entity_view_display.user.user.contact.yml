@@ -24,6 +24,7 @@ mode: contact
 content: {  }
 hidden:
   breadcrumbs: true
+  created: true
   field_ca_member: true
   field_desired_structure: true
   field_firstname: true

@@ -14,7 +14,7 @@ dependencies:
     - node
     - slick_views
     - svg_image
-    - text
+    - text_with_summary
     - user
     - views_fieldsets
 id: les_groupes_de_travail

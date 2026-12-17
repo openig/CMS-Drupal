@@ -15,7 +15,7 @@ dependencies:
     - path
     - scheduler
     - svg_image
-    - text
+    - text_with_summary
 id: node.temoignage.default
 targetEntityType: node
 bundle: temoignage
@@ -148,6 +148,11 @@ content:
   unpublish_on:
     type: datetime_timestamp_no_default
     weight: 54
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  url_redirects:
+    weight: 50
     region: content
     settings: {  }
     third_party_settings: {  }

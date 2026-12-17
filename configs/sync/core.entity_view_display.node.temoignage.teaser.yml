@@ -12,8 +12,8 @@ dependencies:
     - image.style.medium
     - node.type.temoignage
   module:
-    - image
-    - text
+    - svg_image
+    - text_with_summary
     - user
 id: node.temoignage.teaser
 targetEntityType: node

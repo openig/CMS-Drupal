@@ -12,7 +12,7 @@ dependencies:
   module:
     - link
     - svg_image
-    - text
+    - text_with_summary
 id: block_content.bloc_newsletter.default
 targetEntityType: block_content
 bundle: bloc_newsletter

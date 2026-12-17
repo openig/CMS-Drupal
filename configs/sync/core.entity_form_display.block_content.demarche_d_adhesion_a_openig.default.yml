@@ -10,6 +10,7 @@ dependencies:
   module:
     - link
     - text
+    - text_with_summary
 id: block_content.demarche_d_adhesion_a_openig.default
 targetEntityType: block_content
 bundle: demarche_d_adhesion_a_openig
