@@ -132,9 +132,9 @@ function openig_preprocess_node(&$variables, $hook){
         /** @var \Drupal\Core\Entity\Plugin\DataType\EntityReference $entityReference */
         $entityReference = $referenceItem->get('field_type');
         /** @var \Drupal\Core\Entity\Plugin\DataType\EntityAdapter $entityAdapter */
-        $id = $entityReference[0]->target_id;
+        $id = $entityReference[0]->target_id ?? NULL;
 
-        $term = \Drupal\taxonomy\Entity\Term::load($id);
+        $term = $id ? \Drupal\taxonomy\Entity\Term::load($id) : NULL;
 
         if($term){
           $name = $term->get('name')->getValue();
@@ -215,9 +215,9 @@ function openig_preprocess_node(&$variables, $hook){
           /** @var \Drupal\Core\Entity\Plugin\DataType\EntityReference $entityReference */
           $entityReference = $referenceItem->get('field_type');
           /** @var \Drupal\Core\Entity\Plugin\DataType\EntityAdapter $entityAdapter */
-          $id = $entityReference[0]->target_id;
+          $id = $entityReference[0]->target_id ?? NULL;
 
-          $term = \Drupal\taxonomy\Entity\Term::load($id);
+          $term = $id ? \Drupal\taxonomy\Entity\Term::load($id) : NULL;
 
           if($term){
             $name = $term->get('name')->getValue();
